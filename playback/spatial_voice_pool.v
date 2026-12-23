@@ -1,3 +1,4 @@
+// Selects an idle spatial voice or rotates through caller-provided voices when busy.
 module playback
 
 import math

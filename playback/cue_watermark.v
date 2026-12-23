@@ -1,3 +1,4 @@
+// Tracks the last accepted playback cue for one ordered event stream.
 module playback
 
 // At-most-once presentation attempts for one caller-owned, ordered event stream.

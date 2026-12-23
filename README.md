@@ -2,7 +2,7 @@
 
 Audio playback for V applications, with decoded or streamed sounds, spatial
 voices and a silent backend for tests. The native engine is
-[miniaudio 0.11.25](https://github.com/mackron/miniaudio/tree/0.11.25), with
+[miniaudio 0.11.26](https://github.com/mackron/miniaudio/tree/0.11.26), with
 [stb_vorbis 1.22](thirdparty/stb_vorbis/README.md) for Ogg Vorbis.
 
 **0.1.0 is an initial development release.**

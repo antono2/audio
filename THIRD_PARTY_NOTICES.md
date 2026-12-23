@@ -3,13 +3,13 @@
 The root MIT license covers original package code, examples and the generated
 test fixture. It does not replace the notices on the following vendored code.
 
-## miniaudio 0.11.25
+## miniaudio 0.11.26
 
-Upstream: https://github.com/mackron/miniaudio/tree/0.11.25
+Upstream: https://github.com/mackron/miniaudio/tree/0.11.26
 
 `thirdparty/miniaudio/miniaudio.h` is used under the MIT-0 alternative in the
 [included upstream license](thirdparty/miniaudio/LICENSE). Its recorded SHA-256
-is `ac7af4de748b7e26b777f37e01cee313a308a7296a3eb080e2906b320cc55c89`.
+is `6b376c7fbb1352ba1e0e432ab66069b335ea9405e45cb6c30b97ef0f3c9c3e0e`.
 
 ## stb_vorbis 1.22
 

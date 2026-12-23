@@ -1,10 +1,15 @@
+// Demonstrates spatial playback with three pulses each at left, centre and right.
 module main
 
 import antono2.audio.playback
 import os
 import time
 
-// Three short pulses at each position: left, centre, right. No microphone input.
+const spatial_master_gain = f32(0.15)
+const pulse_on_time = 150 * time.millisecond
+const pulse_gap = 250 * time.millisecond
+const position_pause = 800 * time.millisecond
+
 fn main() {
 	run() or {
 		eprintln(err)
@@ -16,7 +21,7 @@ fn run() ! {
 	if os.args.len != 2 {
 		return error('Usage: spatial <short-mono-file.wav|file.ogg> (six seconds, 15% master gain)')
 	}
-	mut audio := playback.new_audio(playback.AudioConfig{ volume: 0.15 })!
+	mut audio := playback.new_audio(playback.AudioConfig{ volume: spatial_master_gain })!
 	defer { audio.shutdown() }
 	audio.set_listener([f32(0), 0, 0]!, [f32(0), 0, -1]!, [f32(0), 1, 0]!)!
 	audio.load('pulse', os.args[1], playback.SoundConfig{ min_distance: 5 })!
@@ -29,10 +34,10 @@ fn run() ! {
 		audio.set_sound_position('pulse', x, 0, -1)!
 		for _ in 0 .. 3 {
 			audio.play('pulse')!
-			time.sleep(150 * time.millisecond)
+			time.sleep(pulse_on_time)
 			audio.stop('pulse')!
-			time.sleep(250 * time.millisecond)
+			time.sleep(pulse_gap)
 		}
-		time.sleep(800 * time.millisecond)
+		time.sleep(position_pause)
 	}
 }

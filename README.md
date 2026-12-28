@@ -70,9 +70,10 @@ audio.play('effect')!
 ## Audio playground
 
 The [Audio playground](https://github.com/antono2/v_imgui_examples/tree/master/examples/audio_playground)
-is a runnable desktop example of this library. Move a sound around the listener,
-adjust its volume and see the corresponding V call. The [example collection](https://github.com/antono2/v_imgui_examples/tree/master/examples)
-includes its source and build instructions.
+is a runnable desktop example of this library. Follow the [build and test guide](https://github.com/antono2/v_imgui_examples/blob/master/docs/audio-playground.md),
+then move a sound around the listener or adjust its volume to see the V call
+behind each control. Browse the [other ImGui examples](https://github.com/antono2/v_imgui_examples/tree/master/examples)
+for more ways to build the interface.
 
 ![Audio playground with a listener diagram, playback controls and the corresponding V call](https://raw.githubusercontent.com/antono2/v_imgui_examples/master/examples/audio_playground/screenshot.png)
 
